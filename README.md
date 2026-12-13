@@ -28,6 +28,9 @@ Here are some ideas to get you started:
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
+- 2026-10-28 : [**Browsing OpenJDK’s code in IntelliJ IDEA**](https://blog.arkey.fr/2026/10/28/browsing-openjdk-java-and-native-code-in-intellij-idea/)  
+    <blockquote>This article explains how to open the OpenJDK codebase in IntelliJ IDEA and navigate &lt;em&gt;Java&lt;/em&gt; and &lt;em&gt;Native&lt;/em&gt; sources seamlessly.</blockquote>  
+
 - 2026-02-08 : [**10 or more reasons to not use JDK’s HttpClient**](https://blog.arkey.fr/2026/02/08/ten-reasons-to-not-use-jdk-httpclient/)  
     <blockquote>This article explains 10+ reasons why after 14 JDK releases the JDK’s &lt;code&gt;HttpClient&lt;/code&gt; introduced with Java 11 is unlikely to be the best option in your app.</blockquote>  
 
@@ -54,9 +57,6 @@ Here are some ideas to get you started:
 
 - 2020-10-23 : [**Reads network addresses in /proc**](https://blog.arkey.fr/2020/10/23/read-network-addresses-in-procfs/)  
     <blockquote>If you happen to be on a read-only container that doesn’t have the usual network utilities,&lt;br&gt;like &lt;code&gt;netstat&lt;/code&gt;, &lt;code&gt;ss&lt;/code&gt; &lpar;socket stat&rpar;, &lt;code&gt;lsof&lt;/code&gt;, etc. then your only option is to leverage procfs,&lt;br&gt;however, procfs displays some data in hexadecimal.&lt;br&gt;</blockquote>  
-
-- 2020-07-27 : [**Embracing JVM unified logging &lpar;JEP-158 / JEP-271&rpar;**](https://blog.arkey.fr/2020/07/28/embracing-jvm-unified-logging-jep-158-jep-271/)  
-    <blockquote>Unified logging was introduced in JDK 9, and is available for us all, in the JDK 11 LTS.&lt;br&gt;Like other great serviceability feature &lpar;&lt;code&gt;jcmd&lt;/code&gt; or JFR&rpar; this was inspired by JRockit.&lt;br&gt;</blockquote>  
 
 
 <!-- BLOG-POST-LIST:END -->
